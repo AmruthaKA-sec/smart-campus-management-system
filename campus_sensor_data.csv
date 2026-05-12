@@ -1,0 +1,12 @@
+﻿area,people,temperature,humidity,water_level
+Hostel A,0,30,68,
+Hostel B,12,27,60,
+Lab 1,0,29,72,
+Lab 2,18,26,58,
+Lecture Hall 1,25,31,75,
+Lecture Hall 2,0,28,65,
+Canteen,15,29,70,
+Admin Building,4,25,55,
+Library,0,24,50,
+Water Tank 2,0,,,78
+Water Tank 1,0,,,42
